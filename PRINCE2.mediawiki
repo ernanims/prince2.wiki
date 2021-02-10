@@ -17,7 +17,7 @@ Uma característica importante é que o PRINCE2 evoluiu para ser utilizado pelo 
 O '''PRINCE2''' fornece um método que pode ser adaptado para a gestão de quaisquer tipos de projetos, independentemente do tamanho e natureza. 
 * [https://athem.net.br/prince2/ | PRINCE2 informações adicionais]
 * [https://athem.net.br/certificado-prince2-vale/ | PRINCE2 vale?]
-* https://athem.net.br/como-recuperar-meu-certificado-prince2/ Certificado PRINCE2]
+* [https://athem.net.br/como-recuperar-meu-certificado-prince2/ Certificado PRINCE2]
 
 [[File:PRINCE2_Foundation_ATHEM.jpg|800px]]
 
@@ -234,6 +234,7 @@ Ou um livro oficial como [https://athem.net.br/produto/preparatorio-para-certifi
 * Onde comprar livro preparatório para a certificação [https://athem.net.br/produto/preparatorio-para-certificacao-prince2-foundation/ PRINCE2 Foundation]
 * Onde comprar o [https://athem.net.br/produto/gerenciando-projetos-de-sucesso-com-prince/ Manual Oficial do PRINCE2]
 * Onde estudar [https://athem.net.br/ o PRINCE2]
+* [[PRINCE2 Outros Links | PRINCE2 Outros Links]]
 
 [[Categoria:Gerênciamento de projetos]]
 
